@@ -1,0 +1,183 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+body{
+    background-color: #9999e9;
+    font-family: "Arial";
+        
+} 
+.registration-form{
+    background-color: #ccffcc;
+    padding: 1em;
+    width: 30%;
+    margin: 2em auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px 0px #00002577;
+}
+input{
+    display: block;
+    width: 90%;
+    margin: .5em auto;
+    padding: .5em;
+    margin-top: .1em;
+    border-radius: 5px;
+    border: solid 1px; 
+}
+label{
+    font-size: .5em;
+}
+input[type='submit']{
+    background-color: #006633;
+        color: #ccffcc
+}
+input[type='submit']{
+    background-color: #006633;
+        color: #ccffcc
+}
+.navbar {
+    background-color: #ccffcc;
+    box-shadow: 2px 2px 2px 0px #00002577;
+    text-align: center;
+}
+.right-nav{
+    text-align: right;
+    display: inline-block;
+    width:25%;
+    margin:0px;
+    
+    
+ }
+ .right-nav li{
+     list-style-type: none;
+     display:inline-block;
+     padding: 1em;
+ }
+ .right-nav li:hover{
+     background-color:#000000;
+ }
+ .navbar {
+    background-color: #ccffcc;
+    box-shadow: 2px 2px 2px 0px #00002577;
+    text-align: center;
+}
+.left-nav{
+    text-align: left;
+    display: inline-block;
+    width:65%;
+    margin:0px;
+    
+ }
+ .left-nav li{
+     list-style-type: none;
+     display:inline-block;
+     padding: 1em;
+ }
+ .left-nav li:hover{
+     background-color:#000000;
+ }
+ .left-nav li:active{
+     background-color:#00ff99;
+ }
+ .logo{
+     background-image: url(logo.jpg);
+     background-size: 75%;
+     background-repeat:no-repeat;
+     background-position:center;
+     width: 1em;
+ }
+ 
+ a{ 
+     text-decoration: none;
+     color: #000000
+     
+  }
+  .title{
+      font-size: 1.2em;
+      font-weight: bold;
+      text-align: center;
+      color: #006633;
+  }
+ .alert{
+      font-size: 8em;
+      font-weight: bold;
+      text-align: center;
+      color:#00ff99;
+  }
+  .container{
+      width:90%;
+      overflow: hidden;
+      position:relative;
+      margin:auto;
+      margin-top: 15px;
+      background-color:#00002577;
+      min-height: 40vh;
+  }
+  .banner{
+      min-height: 35vh;
+      position: relative;
+      background-image: url(pic.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+   }
+   .profile-pic{
+       background-color:#ccffff;
+       background-image: url(profilel.jpg);
+       background-size: cover;
+       width: 20vh;
+       height:20vh;
+       border-radius:100px;
+       position: absolute;
+       top: 10vh;
+       left: 10vh;
+       
+   }
+   #name{
+   padding: 0px;
+   margin:0px;
+   position: relative;
+   top: 15vh;
+   left: 33vh;
+   font-size: 2em;
+   color:#000000;
+}
+.post-container{
+    width: 100%;
+    margin:auto;
+    margin-top: 4vh;
+    box-sizing: border-box;
+ }
+ #post{
+     width: 100%;
+     margin: auto;
+     box-sizing: border-box;
+ }
+ #post-area{
+     width: 90%;
+     height: 3em;
+     resize: none;
+     margin: auto 40px;
+     box-sizing: border-box;
+     overflow:hidden;
+ }
+ .account-post{
+     border: .1em solid;
+     border-color:#ccffff;
+     margin: .5em;
+     padding: 1em;
+ }
+ .account-name{
+     fot-weight: bold;
+     color:#ff66ff;
+ }
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
